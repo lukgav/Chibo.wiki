@@ -1,4 +1,4 @@
-Meeting 1:
+Meeting 1:(All meetings from this point on will be put on Quip)(link will be made)
 
 Program: Food ordering 
 Core: Decides meals(from a random selection) for a period of time. Therefore gets what food is needed for the week.
@@ -19,29 +19,25 @@ Operating Systems:
 * Android
 
 Other Software: 
-* Trialing Quip for 2 weeks
+* Quip
 * XAML: Interpreted in Xamarin used for UI. 
 
 Team Composition
 ***
 **Product Owner/StakeHolder**
   Jay Kas
-**TeamLead**
+**TeamLead(Varies)**
    Jed Sharman
 
 **Team Members(These just can vary to each week)**
 1. Mitch Williamson
 2. Luke Gavin
 
-
 Decisions:
 * Daily Meeting
   * Daily update on Slack
 **Questions**
 1. How will we store our data.(On a server, locally etc...)
-
-**Design**
-1. 
 
 **To Dos**
 * Make a timetable of availabilities(for meet ups and documentation) - Jed
@@ -51,6 +47,7 @@ Decisions:
   1. Recipe, Menu, App: Jed 
   2. Save Formatting: Mitch
   3. ListIngredients & Ingredients: Luke Deadline: Friday (Should make UML diagrams)
+*Make Quip Folder for everyone to add their documentation - Luke(Added after meeting finished)
 
 
 **Classes**
