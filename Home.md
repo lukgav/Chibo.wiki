@@ -46,13 +46,13 @@ Decisions:
 **To Dos**
 * Make a timetable of availabilities(for meet ups and documentation) - Jed
 * Research competitors, menus and these types of food programs. What are the pros/cons of this program - Jay
-* Find out what audience is best to target for this program
-* Code the basic functionality of program - Jed, Mitch, Luke
-  1. Recipe, Menu, App: Jed
+* Find out what audience is best to target for this program - Jay (Should make UML diagrams)
+* Code the basic functionality of program
+  1. Recipe, Menu, App: Jed 
   2. Save Formatting: Mitch
-  3. ListIngredients & Ingredients: Luke
+  3. ListIngredients & Ingredients: Luke Deadline: Friday (Should make UML diagrams)
 
-Should make UML diagrams 
+
 **Classes**
 
 App: static class
