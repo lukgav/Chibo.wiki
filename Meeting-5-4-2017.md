@@ -45,4 +45,5 @@ ListIngredient:
 ***
 1. Work on Navigation and web pages based on the below images
 
-[Image](http://imgur.com/a/5p4gl)
+[Web pages and navigation](http://imgur.com/a/5p4gl)
+[Details and Notes](http://imgur.com/a/tnK7l)
