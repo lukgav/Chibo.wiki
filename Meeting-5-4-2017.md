@@ -33,8 +33,7 @@ ListIngredient:
 
 **Recipe:**
 
-**Pseudo Code:**
-'![](http://imgur.com/a/ZBSzB)Add'
+[**Pseudo Code**](http://imgur.com/a/ZBSzB)
 
 **Day class**
 1. Has Randomize method. Randomizes recipes based on their tags. 
