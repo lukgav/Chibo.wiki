@@ -33,7 +33,7 @@ ListIngredient:
 1. Get rid of number of Ingredients in its fields section(as its quantity is already measured in the List of Ingredients itself)
 2. ListINgredients needs an  method and 'Remove' method
 
-**Recipe: **
+**Recipe:**
 
 **Pseudo Code:**
 '![](http://imgur.com/a/ZBSzB)Add'
@@ -43,6 +43,6 @@ ListIngredient:
 2. What is the 
 
 
-**UI: **
+**UI:**
 ***
-1. 
+1. Work on Navigation and web pages
