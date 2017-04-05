@@ -13,7 +13,7 @@ Meeting Issues:
 
 **Commenting Convention:**
 * Any questions about a piece of code should be made on issues section of the group repository
-* 
+
 Action: 
 ***
 1. Make trello cards for To-Dos.
@@ -39,8 +39,8 @@ ListIngredient:
 '![](http://imgur.com/a/ZBSzB)Add'
 
 **Day class**
-1. Has Randomize method. Randomises recipes based on their tags. 
-2. What is the 
+1. Has Randomize method. Randomizes recipes based on their tags. 
+2. Need to work on tagging convention
 
 
 **UI:**
