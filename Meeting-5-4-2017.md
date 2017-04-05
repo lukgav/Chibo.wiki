@@ -4,12 +4,10 @@ Attendees: Mitch Williamson, Luke Gavin, Jed Sharman.
 
 Meeting Issues: 
 * Concerns about team members and how 
-* 
 
 **Coding Convention:**
 * Camel case for fields, Pascal Case for Methods
 * Use namespaces for different folders for different platforms. 
-* 
 
 **Commenting Convention:**
 * Any questions about a piece of code should be made on issues section of the group repository
