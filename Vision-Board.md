@@ -26,3 +26,12 @@ Change: Our application will allow our target group to make changes to their lif
 ### What are the business goals ###
 
 - To develop an app with low operating overhead, high user appeal and options for paid users, to generate profit for the business.
+
+## Problem ##
+Our target audience schedules are too busy to concern themselves with meal planning. This app will allow them to pre-plan their meal plans for a set amount of time (3 days, 1 week etc..), tells them what ingredients they need to buy, even shows the kilojoules for the meals so they can plan appropriately. 
+The app can put together a shopping list for the user, and in a future update will be able to send this shopping list to your preferred online food delivery service (eg, Woolworths, Coles).
+
+## Benefits ##
+-	Planning
+-	Shopping
+-	Variation
