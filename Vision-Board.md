@@ -14,7 +14,7 @@ Motivation: There is a lack of solid easy to use food/diet apps that help with t
 
 Change: Our application will allow our target group to make changes to their lifestyle and eating habits from the easy use of their phone. Our application gives people more control into what they eat and how they live.
 
-# Business Goals - Jack #
+## Business Goals - Jack ##
 
 ### How is the product going to benefit the company? ###
 
