@@ -1,4 +1,6 @@
-##Target Group - Jed
+# Vision Board
+
+## Target Group - Jed
 
 This product addresses the market segment of people who have time to cook, who are plan orientated and who are moderately tech savy.
 
