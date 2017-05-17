@@ -1,6 +1,6 @@
 These are the methods/requirements that the UI needs:
-* Get Menu(s) (returns List<Menu> or Menu)
-* Get Days in Menu (List<Day> or List<Day> attribute of Menu)
+* Get Menu(s) (returns List\<Menu\> or Menu)
+* Get Days in Menu (List\<Day\> or List\<Day\> attribute of Menu)
     * Each day has to have some form of Label attribute (Day Name / Date?)
 * Get Day (returns Day)
     * Has list of recipes 
