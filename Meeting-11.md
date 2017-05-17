@@ -1,35 +1,28 @@
 
 ***
-Attendance:   Kain, Mitch, Luke, Jack 
-Apologies: Jed
+Attendance:   Kain, Mitch (Skype), Luke, Jack, Jed
+Apologies:
 
 # Agenda: #
         Q. Whats happenings with commits?
-        A. Luke needs to commit more. Show consistent work.
+        A. Luke (EVERYONE) needs to commit more. Show consistent work.
         Q. When can we combine backend and frontend? Needds to be ASAP
         A. 
         Q. Branches
-        A.
+        A. We need to be working on branches, as we have learnt throughout this subject (page on wiki showing this correctly).
         Q. Who will make the presentation
         A. Kain & Luke
         Q. Where is TDD? How did we implement them?
-        A. Backend have implemented TDD.
-        Q. 
-
-
- presentation and demo of the solution. Before delivering the solution, the team has to get the tutor’s approval."
-        Q. Why are we not branching?
-        A. Just branch more. 
-
+        A. Back End have implemented TDD. Mitch and Kain to work together to implement TDD into UI. Jack to implement TDD to DB code (Kain can help).
         
  ## Updates: ##
-     Jack: 
+     Jack: DB done, if you need more methods let me know.
 
     Mitch: 
 
     Luke: 
  
-    Kain: 
+    Kain: Recipes all done and implemented into Database.
 
  ## Issues: ##
 Mitch: Would keep looping around the Day page when clicking the add page. 
@@ -40,7 +33,6 @@ Mitch: Would keep looping around the Day page when clicking the add page.
      
 
   ## Review work: ##
-
 
 Fuge: Databases ends at giving us methods that gives an IEnuerable list 
 Views need to be created for viewing recipes
