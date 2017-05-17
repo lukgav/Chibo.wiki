@@ -4,76 +4,60 @@ Attendance:   Kain, Mitch (Skype), Luke, Jack, Jed
 Apologies:
 
 # Agenda: #
+
         Q. Whats happenings with commits?
-        A. Luke (EVERYONE) needs to commit more. Show consistent work.
-        Q. When can we combine backend and frontend? Needds to be ASAP
-        A. 
-        Q. Branches
+        A. EVERYONE needs to commit more. Show consistent work. throughout
+
+        Q. When can we combine backend and frontend? Needs to be ASAP
+        A. Backend and frontend need to collaborate to find the deadline. Deadline should aim to be this Monday.
+
+        Q. What needs to be done about branching?
         A. We need to be working on branches, as we have learnt throughout this subject (page on wiki showing this correctly).
         Q. Who will make the presentation
         A. Kain & Luke
+
         Q. Where is TDD? How did we implement them?
         A. Back End have implemented TDD. Mitch and Kain to work together to implement TDD into UI. Jack to implement TDD to DB code (Kain can help).
         
  ## Updates: ##
-     Jack: DB done, if you need more methods let me know.
+     Jack: Fixed errors and compiling errors that occurred with the UX stuff Just need to add some methods. Also made more methods that will be filled in by the end of this week.
 
-    Mitch: 
+    Mitch: Finished most everything however needs to work questions about the databases methods and how what tags/ids/names to use from the backend of the program
 
-    Luke: 
+    Luke: Has finished finished the unit testing for the recent code added.
+
+    Jed: Made more search methods program to find recipes.
  
-    Kain: Recipes all done and implemented into Database.
+    Kain: Uploaded all the recipes in to the database. So there is now a base database to use and which can be added to. 
+
+    Database and Frontend has everything working on Android so far. They are not working for iOS or Windows Forms. Backend is only working in Android has not been tested with iOS or Windows Platforms.
 
  ## Issues: ##
-Mitch: Would keep looping around the Day page when clicking the add page. 
+
+ - Mitch: What is the view of the days on the days page?
+Answer: There will be two columns. The first being the name of the Day(left side), the right hand side should have the id which is an integer value. 
+
+ - Mitch: How can Frontend access the global menu object? 
+Answer: It needs to access the Chibo.database object.Backend will have to  make the implementation to abstract this for teh frontend team
+
+ - Branching needs to be done by every individual to get a distinction. Individuals. Especially backend team need to get on top of branching
+
 
   ## Decisions: ##
+ - Backend and frontend need to colloborate fiercely this week to finish off the project so we can get the project working.
+ - Frontend needs to ask any questions they have about the project to back end what they need backend to do the for them
+ - If there is any  confusion on how anything is done our what people are doing this is the time to ask.The individual should not hesitate regardless. The team is there to pull together to help.
+ - Only develop program for Android. Due to issues with Windows platforms, and iOS. These will be considered extensions to the app. 
+
 
   ## Actions: ##
-     
+ - TDD needs to be implemented by the backend, frontend, and database teams to be considered to get distinction
+ - Jack will be working on the CI (a HD requirement hurdle) by using Jenkins.
+ - Backend and Frontend need to branch for everytime they work on the program this week
+ - More consistent commits need to be made by some members of the team
+ - Kain make a few unit tests for Mitch just so you have work show you have done some TDD.
+ - Kain & Luke work on the making the presentato via Prezy. Luke sign up to Prezy
+
 
   ## Review work: ##
-
-Fuge: Databases ends at giving us methods that gives an IEnuerable list 
-Views need to be created for viewing recipes
-Methods should be pretty clear. Is platform agnostic.
-
-Back end: How to break that list down and
-For example: Get recipes from recipe id etc...
-
-Mitch: General User is working
-What goes on each viwe is not there due to not being sure what needs to be displayed.
-
-View of days. 
-What will be the label for the day 
-Make the name and id of the day to identitify the days
-
-Accessing the Menu
-A global menu objectL How can UX access the menu.
-There is a Chibo.database object.Getting recipe by recipe id or getting recipe by ingredient id
-You can see the formats class names and what each takes.
-SQL should be finished by Sunday.
-
-Each day has an Enum method. So the user can get the id or get the enum for Saturday.
-
-Each individual must have unit tests done.
-If UX needs testing then to should have it. UX should make protocols.
-
-Kain - Make a few Unit tests. 
-Not big lg of work being done. Need to push to branches. 
-Make branches and merge. Everyone must do this. Regardless of what is done.
-
-Drop the windows and iOS and just get the Android working.
-Jack and Mitch has everything working on Android so we will have that working.
-
-
-
-
-
-Next iteration should have i
-
- 
-
-Presentation: 
-CI: done on Jenkins will be done by Jack.
-
+Finish everything that is left to be done. 
