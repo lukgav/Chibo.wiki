@@ -24,7 +24,7 @@ Apologies:
 
     Mitch: Finished most everything however needs to work questions about the databases methods and how what tags/ids/names to use from the backend of the program
 
-    Luke: Has finished finished the unit testing for the recent code added.
+    Luke: Has finished the unit testing for the recent code added for TDD
 
     Jed: Made more search methods program to find recipes.
  
